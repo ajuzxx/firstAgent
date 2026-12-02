@@ -1,0 +1,7 @@
+Sneha Kulkarni - Frontend Engineer
+Email: sneha.kulkarni@example.com | Location: Bengaluru, India
+Summary: 3 years crafting accessible, high-performance web interfaces.
+Skills: JavaScript, TypeScript, React, Tailwind CSS, Vite, Playwright
+Experience: Frontend Developer at DesignLab (2023 - Present)
+Experience: Junior UI Developer at WebCraft (2022 - 2023)
+Education: B.E. in Computer Science, VTU

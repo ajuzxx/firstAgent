@@ -1,0 +1,1 @@
+This file is inside dummy_folder to verify non-recursive listing and directory handling.

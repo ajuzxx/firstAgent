@@ -1,0 +1,7 @@
+Divya Kapoor - AI Research Engineer
+Email: divya.kapoor@example.com | Location: New Delhi, India
+Summary: 4 years researching LLM evaluation, fine-tuning, and tool use.
+Skills: Python, PyTorch, Hugging Face, vLLM, LangGraph, Weights & Biases
+Experience: AI Research Engineer at DeepMindset Labs (2023 - Present)
+Experience: Research Associate at IIT Delhi (2021 - 2023)
+Education: M.S. in Computer Science, IIT Delhi

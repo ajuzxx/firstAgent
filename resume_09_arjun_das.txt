@@ -1,0 +1,7 @@
+Arjun Das - QA Automation Engineer
+Email: arjun.das@example.com | Location: Kolkata, India
+Summary: 5 years building automated UI and API test frameworks.
+Skills: Python, Pytest, Selenium, Playwright, Postman, Jenkins
+Experience: Lead QA Engineer at QualityFirst (2022 - Present)
+Experience: Test Automation Engineer at AppWorks (2020 - 2022)
+Education: B.Tech in Information Technology, MAKAUT
